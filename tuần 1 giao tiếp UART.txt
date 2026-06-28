@@ -1,0 +1,7 @@
+tuần 1: giao tiếp UART
+tập trung lập trình giao tiếp uart giữa vxl và labview, 3 con cơ bản là esp32, stm, Arduino
+
+ứng với mỗi 1 con, làm trên phần cứng / mô phỏng, mô phỏng thì proteus + labview (arduino, xài com ảo để 2 ctrinh giao tiếp vs nhau), 2 con kia thì phần cứng
+
+
+tuần 2: CAN
